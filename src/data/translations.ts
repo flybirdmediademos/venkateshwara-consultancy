@@ -27,7 +27,6 @@ export const TRANSLATIONS = {
       title: 'Your Dreams. Our Guidance. Your Financial Future.',
       description:
         'From owning your dream home to expanding your business, Venkateswara Consultancy helps you explore suitable financing options with personalised guidance and professional banking experience.',
-      teluguLine: 'మీ ఆర్థిక అవసరాలకు సరైన మార్గదర్శకత్వం.',
       primaryCta: 'Apply for a Loan',
       secondaryCta: 'Talk to Our Expert',
       chip1: '5 Years of Banking Experience',
@@ -417,7 +416,6 @@ export const TRANSLATIONS = {
       title: 'మీ కలలు. మా మార్గదర్శకత్వం. మీ ఆర్థిక భవిష్యత్తు.',
       description:
         'మీ కలల ఇంటిని సొంతం చేసుకోవడం నుండి మీ వ్యాపారాన్ని విస్తరించడం వరకు, వ్యక్తిగత మార్గదర్శకత్వం మరియు బ్యాంకింగ్ అనుభవంతో తగిన రుణ ఎంపికలను అన్వేషించడంలో వెంకటేశ్వర కన్సల్టెన్సీ మీకు సహాయం చేస్తుంది.',
-      teluguLine: 'మీ ఆర్థిక అవసరాలకు సరైన మార్గదర్శకత్వం.',
       primaryCta: 'రుణం కోసం దరఖాస్తు చేయండి',
       secondaryCta: 'మా నిపుణుడితో మాట్లాడండి',
       chip1: '5 ఏళ్ల బ్యాంకింగ్ అనుభవం',

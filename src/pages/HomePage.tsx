@@ -60,10 +60,6 @@ export const HomePage: React.FC = () => {
                 {t.hero.description}
               </p>
 
-              <p className="font-telugu text-[17px] sm:text-lg font-semibold text-emerald-dark border-l-3 border-gold pl-3.5 py-0.5">
-                {t.hero.teluguLine}
-              </p>
-
               <div className="flex flex-col sm:flex-row gap-3 pt-1">
                 <a
                   href="#quick-enquiry"
