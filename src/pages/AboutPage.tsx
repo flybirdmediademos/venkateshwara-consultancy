@@ -53,42 +53,45 @@ export const AboutPage: React.FC = () => {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="bg-navy text-white rounded-2xl p-8 border border-navy-light shadow-elevated space-y-6">
-                <p className="text-xs font-bold tracking-widest uppercase text-gold">
-                  {t.about.mdCardLabel}
-                </p>
-                <div className="flex items-center gap-4">
-                  <div
-                    className="w-20 h-20 rounded-2xl bg-white/10 border border-gold/50 flex items-center justify-center font-heading text-2xl font-extrabold text-gold shrink-0"
-                    aria-hidden="true"
+              <div className="relative bg-navy-dark text-white rounded-2xl p-8 border border-gold/30 shadow-elevated space-y-6 overflow-hidden">
+                <div className="absolute inset-0 vc-hero-pattern opacity-60 pointer-events-none" aria-hidden="true" />
+                <div className="relative space-y-6">
+                  <p className="text-xs font-bold tracking-[0.2em] uppercase text-gold">
+                    {t.about.mdCardLabel}
+                  </p>
+                  <div className="flex items-center gap-4">
+                    <div
+                      className="w-20 h-20 rounded-2xl bg-gradient-to-br from-gold/25 to-white/5 border-2 border-gold/60 flex items-center justify-center font-heading text-2xl font-extrabold text-gold shrink-0"
+                      aria-hidden="true"
+                    >
+                      BR
+                    </div>
+                    <div>
+                      <h3 className="font-heading text-2xl font-bold text-white">
+                        {SITE_CONFIG.managingDirector}
+                      </h3>
+                      <p className="text-sm text-white/80 mt-1">{t.about.mdRole}</p>
+                    </div>
+                  </div>
+                  <div className="space-y-3 pt-4 border-t border-white/15 text-sm text-white/85">
+                    <p className="flex items-center gap-3">
+                      <Award className="w-4 h-4 text-gold shrink-0" aria-hidden="true" />
+                      <span>{t.about.mdExp}</span>
+                    </p>
+                    <p className="flex items-center gap-3">
+                      <Building2 className="w-4 h-4 text-gold shrink-0" aria-hidden="true" />
+                      <span>{lang === 'te' ? SITE_CONFIG.address.teluguFull : SITE_CONFIG.address.full}</span>
+                    </p>
+                  </div>
+                  <p className="text-[11px] text-white/55 italic">{t.about.mdDisclaimer}</p>
+                  <Link
+                    to="/contact"
+                    className="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-gold hover:bg-gold-dark text-navy font-bold py-3 text-sm transition-colors"
                   >
-                    BR
-                  </div>
-                  <div>
-                    <h3 className="font-heading text-2xl font-bold text-white">
-                      {SITE_CONFIG.managingDirector}
-                    </h3>
-                    <p className="text-sm text-white/80 mt-1">{t.about.mdRole}</p>
-                  </div>
+                    <span>{t.nav.contact}</span>
+                    <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                  </Link>
                 </div>
-                <div className="space-y-3 pt-4 border-t border-white/15 text-sm text-white/85">
-                  <p className="flex items-center gap-3">
-                    <Award className="w-4 h-4 text-gold shrink-0" aria-hidden="true" />
-                    <span>{t.about.mdExp}</span>
-                  </p>
-                  <p className="flex items-center gap-3">
-                    <Building2 className="w-4 h-4 text-gold shrink-0" aria-hidden="true" />
-                    <span>{lang === 'te' ? SITE_CONFIG.address.teluguFull : SITE_CONFIG.address.full}</span>
-                  </p>
-                </div>
-                <p className="text-[11px] text-white/55 italic">{t.about.mdDisclaimer}</p>
-                <Link
-                  to="/contact"
-                  className="w-full inline-flex items-center justify-center gap-2 rounded-lg bg-emerald hover:bg-emerald-dark text-white font-semibold py-3 text-sm transition-colors"
-                >
-                  <span>{t.nav.contact}</span>
-                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
-                </Link>
               </div>
             </div>
           </div>

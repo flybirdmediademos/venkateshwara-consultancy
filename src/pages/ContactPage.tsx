@@ -60,6 +60,8 @@ export const ContactPage: React.FC = () => {
         title={t.contact.title}
         subtitle={t.contact.subtitle}
         breadcrumb={t.nav.contact}
+        image="/images/office-interior.webp"
+        imageAlt="Representative photo of a sunlit modern financial consultancy office interior"
       />
 
       <section className="py-12 sm:py-16 bg-surface">

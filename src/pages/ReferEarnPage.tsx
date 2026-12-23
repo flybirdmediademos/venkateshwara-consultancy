@@ -69,8 +69,15 @@ export const ReferEarnPage: React.FC = () => {
       <section className="py-12 sm:py-16 bg-surface">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           {/* Highlight Strip */}
-          <div className="bg-navy text-white rounded-2xl p-6 sm:p-10 border border-navy-light shadow-elevated grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            <div className="lg:col-span-8 space-y-3">
+          <div className="relative bg-navy-dark text-white rounded-2xl p-6 sm:p-10 border border-gold/30 shadow-elevated grid grid-cols-1 lg:grid-cols-12 gap-8 items-center overflow-hidden">
+            <div className="absolute inset-0 vc-hero-pattern pointer-events-none" aria-hidden="true" />
+            <div
+              className="absolute right-6 -top-8 font-heading text-[160px] sm:text-[220px] font-black text-gold/[0.07] leading-none select-none pointer-events-none"
+              aria-hidden="true"
+            >
+              1%
+            </div>
+            <div className="relative lg:col-span-8 space-y-3">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-bold uppercase tracking-wider">
                 <Award className="w-4 h-4" aria-hidden="true" />
                 <span>{t.refer.badge}</span>
@@ -82,10 +89,10 @@ export const ReferEarnPage: React.FC = () => {
                 {t.refer.termsNote}
               </p>
             </div>
-            <div className="lg:col-span-4 lg:text-right">
+            <div className="relative lg:col-span-4 lg:text-right">
               <a
                 href="#referral-form"
-                className="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-gold hover:bg-gold-dark text-navy font-bold text-sm transition-colors"
+                className="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-gold hover:bg-gold-dark text-navy font-bold text-sm shadow-elevated transition-colors"
               >
                 {t.refer.cta}
               </a>
