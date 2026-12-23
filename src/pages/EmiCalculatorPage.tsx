@@ -19,8 +19,8 @@ export const EmiCalculatorPage: React.FC = () => {
         title={t.emi.title}
         subtitle={t.emi.subtitle}
         breadcrumb={t.nav.emiCalculator}
-        image="/images/hero-consultation.webp"
-        imageAlt="Representative photo of financial professionals reviewing loan repayment charts"
+        image="/images/hero-business-growth.jpg"
+        imageAlt="Representative photo of an Indian business professional inside a modern office"
       />
       <section className="py-12 sm:py-16 bg-surface">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

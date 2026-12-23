@@ -66,8 +66,8 @@ export const JobsPage: React.FC = () => {
         title={t.jobs.title}
         subtitle={t.jobs.subtitle}
         breadcrumb={t.nav.jobs}
-        image="/images/job-interview.webp"
-        imageAlt="Representative photo of young Indian graduates attending a job interview in a modern office"
+        image="/images/banner-careers.jpg"
+        imageAlt="Representative photo of confident young Indian graduates in a modern corporate atrium"
       />
 
       <section className="py-12 sm:py-16 bg-surface">
@@ -95,10 +95,10 @@ export const JobsPage: React.FC = () => {
               </div>
               <div className="rounded-xl overflow-hidden border border-line aspect-[16/10] bg-slate-100">
                 <img
-                  src="/images/job-interview.webp"
-                  alt="Representative photo of a professional job interview discussion"
+                  src="/images/banner-careers.jpg"
+                  alt="Representative photo of confident young Indian graduates in a modern corporate atrium"
                   loading="lazy"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-[75%_25%]"
                 />
               </div>
             </div>

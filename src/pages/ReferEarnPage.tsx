@@ -62,8 +62,8 @@ export const ReferEarnPage: React.FC = () => {
         title={t.refer.title}
         subtitle={t.refer.subtitle}
         breadcrumb={t.nav.refer}
-        image="/images/referral-smartphone.webp"
-        imageAlt="Representative photograph of an Indian professional using a smartphone for referral enquiries"
+        image="/images/banner-referral.jpg"
+        imageAlt="Representative photograph of an Indian executive using a smartphone in a warm lounge"
       />
 
       <section className="py-12 sm:py-16 bg-surface">

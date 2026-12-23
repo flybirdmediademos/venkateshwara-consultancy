@@ -65,8 +65,8 @@ export const RealEstatePage: React.FC = () => {
         title={t.realEstate.title}
         subtitle={t.realEstate.subtitle}
         breadcrumb={t.nav.realEstate}
-        image="/images/residential-property.webp"
-        imageAlt="Representative photo of a modern Indian residential property exterior"
+        image="/images/banner-luxury-villa.jpg"
+        imageAlt="Representative twilight photo of a modern luxury Indian residential villa"
       />
 
       <section className="py-12 sm:py-16 bg-surface">

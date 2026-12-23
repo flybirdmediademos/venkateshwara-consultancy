@@ -24,8 +24,8 @@ export const AboutPage: React.FC = () => {
         title={t.about.title}
         subtitle={t.about.p1}
         breadcrumb={t.nav.about}
-        image="/images/office-interior.webp"
-        imageAlt="Representative modern financial consultancy office interior with wooden desk and natural daylight"
+        image="/images/banner-boardroom.jpg"
+        imageAlt="Representative luxury private financial consultancy boardroom at twilight"
       />
 
       <section className="py-16 sm:py-20 bg-white">

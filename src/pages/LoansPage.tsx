@@ -28,8 +28,8 @@ export const LoansPage: React.FC = () => {
         title={t.loansSection.title}
         subtitle={t.loansSection.subtitle}
         breadcrumb={t.nav.loans}
-        image="/images/home-loan-family.webp"
-        imageAlt="Representative photo of a happy Indian family inside a sunlit home"
+        image="/images/hero-family-villa.jpg"
+        imageAlt="Representative photo of a joyful South Indian family outside a modern villa"
       />
 
       <section className="py-12 sm:py-16 bg-surface">
